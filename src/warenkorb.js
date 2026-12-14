@@ -50,7 +50,7 @@ function warenkorbSumme(warenkorb) {
 // Zieht 10 % Rabatt ab, aber nur AB einem Einkaufswert von 50 Euro.
 // Beispiel: rabattAnwenden(60)  ->  54
 function rabattAnwenden(summe) {
-  if (summe >= 50) {
+  if (summe > 50) {
     return runden(summe * 0.9);
   }
   return summe;
